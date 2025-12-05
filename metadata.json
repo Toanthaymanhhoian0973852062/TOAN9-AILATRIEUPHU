@@ -1,0 +1,5 @@
+{
+  "name": "Ai Là Triệu Phú - Toán 9",
+  "description": "Trò chơi mô phỏng Ai Là Triệu Phú với bộ câu hỏi Toán học lớp 9 (Sách Kết nối tri thức), sử dụng Gemini API để tạo câu hỏi.",
+  "requestFramePermissions": []
+}
